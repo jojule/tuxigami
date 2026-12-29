@@ -1,0 +1,10 @@
+GNU C Library (glibc 2.41)
+Copyright (C) 1991-2025 Free Software Foundation, Inc.
+GNU Lesser General Public License, version 2.1 or later (LGPL-2.1-or-later).
+
+Core uses glibc startup objects and dynamically links to Debian's libc.so.6.
+Read the complete LGPL 2.1 offline in /usr/share/common-licenses/LGPL-2.1
+and Debian's notices in /usr/share/doc/libc6/copyright.
+You may replace the shared library with a compatible modified version,
+modify Core for your own use and reverse engineer it to debug those changes.
+Core's source and build scripts allow rebuilding and relinking.

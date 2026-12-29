@@ -1,0 +1,2 @@
+Defaults:dev pam_service=tuxigami-sudo,pam_login_service=tuxigami-sudo,timestamp_timeout=0,passwd_tries=1
+dev ALL=(ALL:ALL) PASSWD: ALL

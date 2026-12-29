@@ -1,0 +1,3 @@
+Linux authentication
+The login supervisor and PAM module use the distribution's PAM and
+pam_misc libraries. Linux supplies sudo and its policy configuration.
