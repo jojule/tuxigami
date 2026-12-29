@@ -1,7 +1,6 @@
 {
   "unit": "seconds",
   "version": "1.1",
-  "preview": true,
   "devices": [
     {
       "id": "ipad",
@@ -135,7 +134,20 @@
           }
         },
         "i14": {
+          "about": "Tuxigami 1.1 before its release. The page opens in Tuxigami’s own browser beside the terminal. Frequent snapshots are on: Tuxigami also saves every few seconds while Linux works. Debian 13 for ARM64 with 3 virtual CPUs and 1 GB of memory. Earlier tests used Safari.",
           "results": {
+            "git": {
+              "attempts": [0.155, 0.153, 0.163]
+            },
+            "create": {
+              "attempts": [93.185, 94.074, 93.054]
+            },
+            "dev": {
+              "attempts": [10.002, 9.995, 10.335]
+            },
+            "save": {
+              "attempts": [0.148, 0.15, 0.17]
+            },
             "docker": {
               "about": "Tuxigami 1.1 before its release. The page opens in Tuxigami’s own browser beside the terminal. Frequent snapshots are on: Tuxigami also saves every few seconds while Linux works. Debian 13 for ARM64 with 3 virtual CPUs and 1 GB of memory. Earlier tests used Safari.",
               "primary": {
@@ -296,7 +308,20 @@
           }
         },
         "i14": {
+          "about": "Tuxigami 1.1 before its release. The page opens in Tuxigami’s own browser beside the terminal. Frequent snapshots are off: Tuxigami saves when you leave the app, not every few seconds. Debian 13 for ARM64 with 3 virtual CPUs and 1 GB of memory. Earlier tests used Safari.",
           "results": {
+            "git": {
+              "attempts": [0.149, 0.151, 0.152]
+            },
+            "create": {
+              "attempts": [89.871, 87.086, 87.604]
+            },
+            "dev": {
+              "attempts": [9.738, 9.771, 9.592]
+            },
+            "save": {
+              "attempts": [0.145, 0.137, 0.145]
+            },
             "docker": {
               "about": "Tuxigami 1.1 before its release. The page opens in Tuxigami’s own browser beside the terminal. Frequent snapshots are off: Tuxigami saves when you leave the app, not every few seconds. Debian 13 for ARM64 with 3 virtual CPUs and 1 GB of memory. Earlier tests used Safari.",
               "primary": {
