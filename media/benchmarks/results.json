@@ -1,0 +1,537 @@
+{
+  "unit": "seconds",
+  "version": "1.1",
+  "preview": true,
+  "devices": [
+    {
+      "id": "ipad",
+      "name": "iPad Pro M4",
+      "label": "11-inch iPad Pro · M4 · 8 GB",
+      "os": "27.3.1"
+    },
+    {
+      "id": "duo",
+      "name": "iPhone Duo",
+      "label": "iPhone Duo · Inner display",
+      "os": "27.3"
+    },
+    {
+      "id": "i14",
+      "name": "iPhone 14",
+      "label": "iPhone 14 · A15 · 6 GB",
+      "os": "27.3.1"
+    },
+    {
+      "id": "mac",
+      "name": "MacBook Pro M3 Max",
+      "label": "MacBook Pro · M3 Max · 48 GB",
+      "os": "27.2.1"
+    }
+  ],
+  "cases": ["git", "create", "dev", "save", "docker", "jupyter", "files"],
+  "apps": [
+    {
+      "name": "Tuxigami",
+      "snapshots": true,
+      "devices": {
+        "ipad": {
+          "about": "Tuxigami 1.1 before its release. The page opens in Tuxigami’s own browser beside the terminal. Frequent snapshots are on: Tuxigami also saves every few seconds while Linux works. Debian 13 for ARM64 with 4 virtual CPUs and 2 GB of memory. Earlier tests used Safari.",
+          "results": {
+            "git": {
+              "attempts": [0.114, 0.102, 0.119]
+            },
+            "create": {
+              "attempts": [60.645, 59.841, 61.112]
+            },
+            "dev": {
+              "attempts": [7.248, 7.276, 7.227]
+            },
+            "save": {
+              "attempts": [0.109, 0.108, 0.099]
+            },
+            "docker": {
+              "about": "Tuxigami 1.1 before its release. The page opens in Tuxigami’s own browser beside the terminal. Frequent snapshots are on: Tuxigami also saves every few seconds while Linux works. Debian 13 for ARM64 with 4 virtual CPUs and 2 GB of memory. Earlier tests used Safari.",
+              "primary": {
+                "attempts": [11.94, 12.6, 11.79],
+                "selected": 2
+              },
+              "secondary": {
+                "attempts": [5, 4.91, 5.07],
+                "selected": 2
+              }
+            },
+            "jupyter": {
+              "about": "Tuxigami 1.1 before its release. The page opens in Tuxigami’s own browser beside the terminal. Frequent snapshots are on: Tuxigami also saves every few seconds while Linux works. Debian 13 for ARM64 with 4 virtual CPUs and 2 GB of memory. Earlier tests used Safari.",
+              "primary": {
+                "attempts": [8.76, 8.4, 8],
+                "selected": 2
+              },
+              "secondary": {
+                "attempts": [1.99, 1.95, 1.96],
+                "selected": 2
+              }
+            },
+            "files": {
+              "about": "Tuxigami 1.1 before its release. The page opens in Tuxigami’s own browser beside the terminal. Frequent snapshots are on: Tuxigami also saves every few seconds while Linux works. Debian 13 for ARM64 with 4 virtual CPUs and 2 GB of memory. Earlier tests used Safari.",
+              "primary": {
+                "attempts": [8.58, 9.02, 8.51],
+                "selected": 2
+              },
+              "secondary": {
+                "attempts": [0.4, 0.38, 0.34],
+                "selected": 2
+              }
+            }
+          }
+        },
+        "duo": {
+          "about": "Tuxigami 1.1 before its release. The page opens in Tuxigami’s own browser beside the terminal. Frequent snapshots are on: Tuxigami also saves every few seconds while Linux works. Debian 13 for ARM64 with 4 virtual CPUs and 2 GB of memory. Earlier tests used Safari.",
+          "results": {
+            "git": {
+              "attempts": [0.116, 0.121, 0.118]
+            },
+            "create": {
+              "attempts": [55.046, 52.26, 52.462]
+            },
+            "dev": {
+              "attempts": [9.949, 7.06, 7.358]
+            },
+            "save": {
+              "attempts": [0.113, 0.131, 0.1]
+            },
+            "docker": {
+              "about": "Tuxigami 1.1 before its release. The page opens in Tuxigami’s own browser beside the terminal. Frequent snapshots are on: Tuxigami also saves every few seconds while Linux works. Debian 13 for ARM64 with 4 virtual CPUs and 2 GB of memory. Earlier tests used Safari.",
+              "primary": {
+                "attempts": [13.02, 12.85, 11.98],
+                "selected": 2
+              },
+              "secondary": {
+                "attempts": [4.93, 4.65, 5.08],
+                "selected": 2
+              }
+            },
+            "jupyter": {
+              "about": "Tuxigami 1.1 before its release. The page opens in Tuxigami’s own browser beside the terminal. Frequent snapshots are on: Tuxigami also saves every few seconds while Linux works. Debian 13 for ARM64 with 4 virtual CPUs and 2 GB of memory. Earlier tests used Safari.",
+              "primary": {
+                "attempts": [7.7, 7.37, 7.26],
+                "selected": 2
+              },
+              "secondary": {
+                "attempts": [1.7, 1.75, 1.74],
+                "selected": 2
+              }
+            },
+            "files": {
+              "about": "Tuxigami 1.1 before its release. The page opens in Tuxigami’s own browser beside the terminal. Frequent snapshots are on: Tuxigami also saves every few seconds while Linux works. Debian 13 for ARM64 with 4 virtual CPUs and 2 GB of memory. Earlier tests used Safari.",
+              "primary": {
+                "attempts": [4.67, 2.99, 2.98],
+                "selected": 2
+              },
+              "secondary": {
+                "attempts": [0.39, 0.4, 0.37],
+                "selected": 2
+              }
+            }
+          }
+        },
+        "i14": {
+          "results": {
+            "docker": {
+              "about": "Tuxigami 1.1 before its release. The page opens in Tuxigami’s own browser beside the terminal. Frequent snapshots are on: Tuxigami also saves every few seconds while Linux works. Debian 13 for ARM64 with 3 virtual CPUs and 1 GB of memory. Earlier tests used Safari.",
+              "primary": {
+                "attempts": [20.43, 20.47, 19.02],
+                "selected": 2
+              },
+              "secondary": {
+                "attempts": [8.02, 8.24, 8.53],
+                "selected": 2
+              }
+            },
+            "jupyter": {
+              "about": "Tuxigami 1.1 before its release. The page opens in Tuxigami’s own browser beside the terminal. Frequent snapshots are on: Tuxigami also saves every few seconds while Linux works. Debian 13 for ARM64 with 3 virtual CPUs and 1 GB of memory. Earlier tests used Safari.",
+              "primary": {
+                "attempts": [13.01, 12.23, 12.14],
+                "selected": 2
+              },
+              "secondary": {
+                "attempts": [2.73, 2.77, 2.69],
+                "selected": 2
+              }
+            },
+            "files": {
+              "about": "Tuxigami 1.1 before its release. The page opens in Tuxigami’s own browser beside the terminal. Frequent snapshots are on: Tuxigami also saves every few seconds while Linux works. Debian 13 for ARM64 with 3 virtual CPUs and 1 GB of memory. Earlier tests used Safari.",
+              "primary": {
+                "attempts": [9.73, 9.65, 9.74],
+                "selected": 1
+              },
+              "secondary": {
+                "attempts": [0.99, 1, 0.99],
+                "selected": 1
+              }
+            }
+          }
+        },
+        "mac": {
+          "about": "Tuxigami 1.1 before its release. The page opens in Tuxigami’s own browser beside the terminal. Frequent snapshots are on: Tuxigami also saves every few seconds while Linux works. Debian 13 for ARM64 with 6 virtual CPUs and 3 GB of memory. Earlier tests used Safari.",
+          "results": {
+            "git": {
+              "attempts": [0.237, 0.102, 0.181]
+            },
+            "create": {
+              "attempts": [16.288, 17.016, 17.936]
+            },
+            "dev": {
+              "attempts": [1.978, 4.119, 1.9]
+            },
+            "save": {
+              "attempts": [0.103, 0.101, 0.09]
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Tuxigami",
+      "snapshots": false,
+      "devices": {
+        "ipad": {
+          "about": "Tuxigami 1.1 before its release. The page opens in Tuxigami’s own browser beside the terminal. Frequent snapshots are off: Tuxigami saves when you leave the app, not every few seconds. Debian 13 for ARM64 with 4 virtual CPUs and 2 GB of memory. Earlier tests used Safari.",
+          "results": {
+            "git": {
+              "attempts": [0.094, 0.104, 0.11]
+            },
+            "create": {
+              "attempts": [58.552, 57.895, 58.388]
+            },
+            "dev": {
+              "attempts": [6.986, 6.999, 6.935]
+            },
+            "save": {
+              "attempts": [0.101, 0.107, 0.105]
+            },
+            "docker": {
+              "about": "Tuxigami 1.1 before its release. The page opens in Tuxigami’s own browser beside the terminal. Frequent snapshots are off: Tuxigami saves when you leave the app, not every few seconds. Debian 13 for ARM64 with 4 virtual CPUs and 2 GB of memory. Earlier tests used Safari.",
+              "primary": {
+                "attempts": [11.89, 12.3, 11.38],
+                "selected": 2
+              },
+              "secondary": {
+                "attempts": [4.63, 4.62, 5.09],
+                "selected": 2
+              }
+            },
+            "jupyter": {
+              "about": "Tuxigami 1.1 before its release. The page opens in Tuxigami’s own browser beside the terminal. Frequent snapshots are off: Tuxigami saves when you leave the app, not every few seconds. Debian 13 for ARM64 with 4 virtual CPUs and 2 GB of memory. Earlier tests used Safari.",
+              "primary": {
+                "attempts": [8.24, 7.94, 7.97],
+                "selected": 1
+              },
+              "secondary": {
+                "attempts": [1.9, 1.92, 1.91],
+                "selected": 1
+              }
+            },
+            "files": {
+              "about": "Tuxigami 1.1 before its release. The page opens in Tuxigami’s own browser beside the terminal. Frequent snapshots are off: Tuxigami saves when you leave the app, not every few seconds. Debian 13 for ARM64 with 4 virtual CPUs and 2 GB of memory. Earlier tests used Safari.",
+              "caveat": "On iPad, the session with snapshots off ran Jupyter alone. The one with snapshots on ran Docker and Jupyter, so the workloads differ.",
+              "primary": {
+                "attempts": [5.14, 5.06, 5.05],
+                "selected": 2
+              },
+              "secondary": {
+                "attempts": [0.4, 0.34, 0.34],
+                "selected": 2
+              }
+            }
+          }
+        },
+        "duo": {
+          "about": "Tuxigami 1.1 before its release. The page opens in Tuxigami’s own browser beside the terminal. Frequent snapshots are off: Tuxigami saves when you leave the app, not every few seconds. Debian 13 for ARM64 with 4 virtual CPUs and 2 GB of memory. Earlier tests used Safari.",
+          "results": {
+            "git": {
+              "attempts": [0.096, 0.117, 0.112]
+            },
+            "create": {
+              "attempts": [51.519, 50.159, 49.911]
+            },
+            "dev": {
+              "attempts": [6.469, 6.298, 6.206]
+            },
+            "save": {
+              "attempts": [0.115, 0.121, 0.126]
+            },
+            "docker": {
+              "about": "Tuxigami 1.1 before its release. The page opens in Tuxigami’s own browser beside the terminal. Frequent snapshots are off: Tuxigami saves when you leave the app, not every few seconds. Debian 13 for ARM64 with 4 virtual CPUs and 2 GB of memory. Earlier tests used Safari.",
+              "primary": {
+                "attempts": [12.21, 13.58, 12.93],
+                "selected": 0
+              },
+              "secondary": {
+                "attempts": [4.32, 5.08, 4.39],
+                "selected": 0
+              }
+            },
+            "jupyter": {
+              "about": "Tuxigami 1.1 before its release. The page opens in Tuxigami’s own browser beside the terminal. Frequent snapshots are off: Tuxigami saves when you leave the app, not every few seconds. Debian 13 for ARM64 with 4 virtual CPUs and 2 GB of memory. Earlier tests used Safari.",
+              "primary": {
+                "attempts": [7.59, 7.29, 7.23],
+                "selected": 2
+              },
+              "secondary": {
+                "attempts": [1.62, 1.65, 1.65],
+                "selected": 2
+              }
+            },
+            "files": {
+              "about": "Tuxigami 1.1 before its release. The page opens in Tuxigami’s own browser beside the terminal. Frequent snapshots are off: Tuxigami saves when you leave the app, not every few seconds. Debian 13 for ARM64 with 4 virtual CPUs and 2 GB of memory. Earlier tests used Safari.",
+              "primary": {
+                "attempts": [3.11, 3.12, 3.04],
+                "selected": 2
+              },
+              "secondary": {
+                "attempts": [0.38, 0.42, 0.36],
+                "selected": 2
+              }
+            }
+          }
+        },
+        "i14": {
+          "results": {
+            "docker": {
+              "about": "Tuxigami 1.1 before its release. The page opens in Tuxigami’s own browser beside the terminal. Frequent snapshots are off: Tuxigami saves when you leave the app, not every few seconds. Debian 13 for ARM64 with 3 virtual CPUs and 1 GB of memory. Earlier tests used Safari.",
+              "primary": {
+                "attempts": [15.93, 15.78, 15.81],
+                "selected": 1
+              },
+              "secondary": {
+                "attempts": [7.8, 7.57, 7.36],
+                "selected": 1
+              }
+            },
+            "jupyter": {
+              "about": "Tuxigami 1.1 before its release. The page opens in Tuxigami’s own browser beside the terminal. Frequent snapshots are off: Tuxigami saves when you leave the app, not every few seconds. Debian 13 for ARM64 with 3 virtual CPUs and 1 GB of memory. Earlier tests used Safari.",
+              "primary": {
+                "attempts": [14.02, 11.55, 11.6],
+                "selected": 1
+              },
+              "secondary": {
+                "attempts": [2.72, 2.66, 2.72],
+                "selected": 1
+              }
+            },
+            "files": {
+              "about": "Tuxigami 1.1 before its release. The page opens in Tuxigami’s own browser beside the terminal. Frequent snapshots are off: Tuxigami saves when you leave the app, not every few seconds. Debian 13 for ARM64 with 3 virtual CPUs and 1 GB of memory. Earlier tests used Safari.",
+              "primary": {
+                "attempts": [6.63, 6.51, 6.55],
+                "selected": 1
+              },
+              "secondary": {
+                "attempts": [0.98, 0.97, 0.95],
+                "selected": 1
+              }
+            }
+          }
+        },
+        "mac": {
+          "about": "Tuxigami 1.1 before its release. The page opens in Tuxigami’s own browser beside the terminal. Frequent snapshots are off: Tuxigami saves when you leave the app, not every few seconds. Debian 13 for ARM64 with 6 virtual CPUs and 3 GB of memory. Earlier tests used Safari.",
+          "results": {
+            "git": {
+              "attempts": [0.091, 0.092, 0.091]
+            },
+            "create": {
+              "attempts": [14.779, 15.282, 15.851]
+            },
+            "dev": {
+              "attempts": [1.819, 1.894, 1.868]
+            },
+            "save": {
+              "attempts": [0.091, 0.098, 0.099]
+            },
+            "docker": {
+              "about": "Tuxigami 1.1 before its release. The page opens in Tuxigami’s own browser beside the terminal. Frequent snapshots are off: Tuxigami saves when you leave the app, not every few seconds. Debian 13 for ARM64 with 6 virtual CPUs and 3 GB of memory. Earlier tests used Safari.",
+              "caveat": "Mac times varied widely as other work increased system load. Select a time to see all three runs.",
+              "primary": {
+                "attempts": [9.06, 17.44, 48.95],
+                "selected": 0
+              },
+              "secondary": {
+                "attempts": [1.97, 8.92, 29.12],
+                "selected": 0
+              }
+            },
+            "jupyter": {
+              "about": "Tuxigami 1.1 before its release. The page opens in Tuxigami’s own browser beside the terminal. Frequent snapshots are off: Tuxigami saves when you leave the app, not every few seconds. Debian 13 for ARM64 with 6 virtual CPUs and 3 GB of memory. Earlier tests used Safari.",
+              "caveat": "The third Mac run took much longer than the first two. We don’t know why. Select a time to see all three runs.",
+              "primary": {
+                "attempts": [3.38, 3.3, 11.21],
+                "selected": 1
+              },
+              "secondary": {
+                "attempts": [0.67, 0.69, 0.81],
+                "selected": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "ViSH",
+      "devices": {
+        "ipad": {
+          "about": "Version 1.1.1 from the App Store. Alpine Linux for ARM64 with 9 virtual CPUs and 4 GB of memory.",
+          "results": {
+            "git": {
+              "attempts": [0.495, 0.476, 0.548]
+            },
+            "create": {
+              "attempts": [74.793, 72.507, 73.443]
+            },
+            "dev": {
+              "attempts": [7.6, 7.754, 7.737]
+            },
+            "save": {
+              "attempts": [0.115, 0.118, 0.131]
+            }
+          }
+        },
+        "duo": {
+          "about": "Version 1.1.1 from the App Store. Alpine Linux for ARM64 with 6 virtual CPUs and 3 GB of memory.",
+          "results": {
+            "git": {
+              "attempts": [0.318, 0.4, 0.409]
+            },
+            "create": {
+              "attempts": [61.378, 60.953, 60.798]
+            },
+            "dev": {
+              "attempts": [7.084, 6.879, 7.002],
+              "sideBySide": "On iPhone, ViSH stops running when Safari covers it, so we measured it with both apps sharing the screen. The time is as measured, with nothing added."
+            },
+            "save": {
+              "attempts": [0.138, 0.131, 0.126],
+              "sideBySide": "On iPhone, ViSH stops running when Safari covers it, so we measured it with both apps sharing the screen. The time is as measured, with nothing added."
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Unkernel",
+      "devices": {
+        "ipad": {
+          "about": "Version 1.0.0 from the App Store. Debian 13 for ARM64 with 1 virtual CPU and 1 GB of memory.",
+          "results": {
+            "git": {
+              "attempts": [0.196, 0.22, 0.22]
+            },
+            "create": {
+              "attempts": [150.637, 155.035, 152.655]
+            },
+            "dev": {
+              "unsupported": "Unkernel stops Linux 1 to 3 seconds after Safari covers it. Beside Safari it keeps running, but on iPhone Safari couldn’t connect to a server inside it, and the app has no setting for that."
+            },
+            "save": {
+              "unsupported": "Unkernel stops Linux 1 to 3 seconds after Safari covers it. Beside Safari it keeps running, but on iPhone Safari couldn’t connect to a server inside it, and the app has no setting for that."
+            }
+          }
+        },
+        "duo": {
+          "about": "Version 1.0.0 from the App Store. Debian 13 for ARM64 with 1 virtual CPU and 1 GB of memory.",
+          "results": {
+            "git": {
+              "attempts": [0.187, 0.178, 0.196]
+            },
+            "create": {
+              "attempts": [139.218, 134.021, 157.304]
+            },
+            "dev": {
+              "unsupported": "Unkernel stops Linux 4 seconds after Safari covers it. Beside Safari it keeps running, but Safari couldn’t connect to a server inside it, and the app has no setting for that."
+            },
+            "save": {
+              "unsupported": "Unkernel stops Linux 4 seconds after Safari covers it. Beside Safari it keeps running, but Safari couldn’t connect to a server inside it, and the app has no setting for that."
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "UTM SE",
+      "devices": {
+        "ipad": {
+          "about": "Version 5.0.9 from the App Store. Debian for ARM64 on an emulated computer that we set up with 2 virtual CPUs and 2 GB of memory.",
+          "results": {
+            "git": {
+              "attempts": [2.682, 3.088, 3.135]
+            },
+            "create": {
+              "attempts": [938.64, 902.512, 902.688]
+            },
+            "dev": {
+              "unsupported": "Linux stops 32 seconds after Safari opens, even with “Continue running VM in the background” on. The first page from the dev server takes longer than that."
+            },
+            "save": {
+              "unsupported": "Linux stops 32 seconds after Safari opens, even with “Continue running VM in the background” on. The preview needs Safari in front for longer than that."
+            }
+          }
+        },
+        "duo": {
+          "about": "Version 5.0.9 from the App Store. Debian for ARM64 on an emulated computer that we set up with 2 virtual CPUs and 2 GB of memory.",
+          "results": {
+            "git": {
+              "attempts": [2.296, 2.242, 2.698]
+            },
+            "create": {
+              "attempts": [927.921, 896.649, 940.106]
+            },
+            "dev": {
+              "unsupported": "Linux stops 34 seconds after Safari opens, even with “Continue running VM in the background” on. The first page from the dev server takes longer than that."
+            },
+            "save": {
+              "unsupported": "Linux stops 34 seconds after Safari opens, even with “Continue running VM in the background” on. The preview needs Safari in front for longer than that."
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Pocket Distro",
+      "devices": {
+        "ipad": {
+          "about": "Version 1.0.5 from the App Store. Debian for ARM64. Linux sees 1 virtual CPU.",
+          "results": {
+            "git": {
+              "attempts": [1.367, 1.296, 1.383]
+            },
+            "create": {
+              "attempts": [710.391, 707.77, 704.412]
+            },
+            "dev": {
+              "attempts": [158.155, 158.502, 164.914]
+            },
+            "save": {
+              "unsupported": "Pocket Distro doesn’t tell programs when a file changes. Next.js never notices the save, so the page doesn’t update."
+            }
+          }
+        },
+        "duo": {
+          "about": "Version 1.0.5 from the App Store. Debian for ARM64. Linux sees 1 virtual CPU.",
+          "results": {
+            "git": {
+              "attempts": [1.181, 1.196, 1.189]
+            },
+            "create": {
+              "attempts": [692.605, 688.089, 680.338]
+            },
+            "dev": {
+              "attempts": [151.441, 149.062, 147.418]
+            },
+            "save": {
+              "unsupported": "Pocket Distro doesn’t tell programs when a file changes. Next.js never notices the save, so the page doesn’t update."
+            }
+          }
+        }
+      }
+    }
+  ]
+}

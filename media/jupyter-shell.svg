@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1517" viewBox="0 0 1100 1517" role="img" aria-labelledby="title desc">
+  <title id="title">Starting JupyterLab in the Tuxigami terminal</title>
+  <desc id="desc">A Debian shell example with installation output omitted. Install Python with apt, set up a virtual environment, start JupyterLab and open port 8888 in Tuxigami.</desc>
+  <style>
+    text { font: 48px "SFMono-Regular", Consolas, "Liberation Mono", "DejaVu Sans Mono", monospace; fill: #f1f0eb; }
+    .user { fill: #74dfab; font-weight: bold; }
+    .path { fill: #86b3ff; font-weight: bold; }
+    .out { fill: #c5cad2; }
+    .prompt { fill: #74dfab; }
+    .env { fill: #efb575; }
+  </style>
+  <rect width="1100" height="1517" fill="#1c1d1e"/>
+  <g transform="translate(50 0)" xml:space="preserve">
+    <text y="88"><tspan class="user">root@tuxigami</tspan>:<tspan class="path">~</tspan></text>
+    <text y="153"><tspan class="prompt">#</tspan> apt install python3-venv</text>
+    <text y="218"><tspan class="prompt">#</tspan> su - dev</text>
+
+    <text y="326"><tspan class="user">dev@tuxigami</tspan>:<tspan class="path">~</tspan></text>
+    <text y="391"><tspan class="prompt">$</tspan> uname -sm</text>
+    <text y="456" class="out">Linux aarch64</text>
+    <text y="521"><tspan class="prompt">$</tspan> cd ~/taxis</text>
+    <text y="586"><tspan class="prompt">$</tspan> ls</text>
+    <text y="651" class="out">city.py<tspan x="405">Evening.ipynb</tspan></text>
+    <text y="716" class="out">taxi_zones.zip</text>
+    <text y="781" class="out">yellow_tripdata_2026-10.parquet</text>
+
+    <text y="889"><tspan class="user">dev@tuxigami</tspan>:<tspan class="path">~/taxis</tspan></text>
+    <text y="954"><tspan class="prompt">$</tspan> python3 -m venv .venv</text>
+    <text y="1019"><tspan class="prompt">$</tspan> source .venv/bin/activate</text>
+    <text y="1084"><tspan class="prompt">$</tspan> pip install jupyterlab duckdb \</text>
+    <text x="116" y="1149">matplotlib numpy pyshp</text>
+
+    <text y="1250"><tspan class="env">(.venv) </tspan><tspan class="user">dev@tuxigami</tspan>:<tspan class="path">~/taxis</tspan></text>
+    <text y="1315"><tspan class="prompt">$</tspan> jupyter lab --no-browser \</text>
+    <text x="116" y="1380">&gt; ~/lab.log 2&gt;&amp;1 &amp;</text>
+    <text y="1445"><tspan class="prompt">$</tspan> tuxigami browser 8888</text>
+    <rect x="670" y="1403" width="26" height="52" fill="#fa7745"/>
+  </g>
+</svg>
