@@ -278,8 +278,8 @@ Pre-release Tuxigami 1.1 results in **seconds**, with frequent snapshots **on**.
 | Task | iPad Pro M4 | iPhone Duo | iPhone 14 | MacBook Pro M3 Max |
 | --- | ---: | ---: | ---: | ---: |
 | Local Git clone, edit and commit | 0.102 | 0.116 | 0.153 | 0.102 |
-| Create a Next.js project | 59.841 | 52.260 | 93.054 | 16.288 |
-| Start server to first interaction | 7.227 | 7.060 | 9.995 | 1.900 |
+| `npx create-next-app` (cached packages) | 59.841 | 52.260 | 93.054 | 16.288 |
+| `npm run dev` (Next.js) → interactive page | 7.227 | 7.060 | 9.995 | 1.900 |
 | Save in Neovim to browser update | 0.099 | 0.100 | 0.148 | 0.090 |
 | Docker vote / rebuild | 11.79 / 5.07 | 11.98 / 5.08 | 19.02 / 8.53 | — |
 | Jupyter notebook / redraw | 8.00 / 1.96 | 7.26 / 1.74 | 12.14 / 2.69 | — |
@@ -297,7 +297,7 @@ The videos show the workloads on iPad with frequent snapshots **off**. Pauses ar
 <summary>Test conditions, snapshots off and comparison data</summary>
 
 - **Git** clones a local repository of 1,024 files without hard links, changes one file and commits it.
-- **Next.js** measures a cached `create-next-app` install, a warm server restart until a click updates the page, and a Neovim save until the running page changes without losing state. The benchmark uses Next.js 16.5.1.
+- **Next.js** tests use version 16.5.1. `npx create-next-app` installs dependencies from the npm cache and generates route types. We time `npm run dev` from a warm restart until a click updates the counter, plus two browser frames. The Neovim test measures how long a saved edit takes to appear in the browser without resetting the counter.
 - **Docker** starts five cached services, submits a vote and waits for the result. The second measurement rebuilds one changed service and checks the updated page.
 - **Jupyter** runs the taxi notebook from a fresh Python kernel, excluding JupyterLab startup. Changing the hour reruns only the last cell.
 - **Files** opens a Python script in Neovim. The first measurement includes restoring the Linux session. The second starts with the session in memory.
@@ -307,8 +307,8 @@ The videos show the workloads on iPad with frequent snapshots **off**. Pauses ar
 | Task | iPad Pro M4 | iPhone Duo | iPhone 14 | MacBook Pro M3 Max |
 | --- | ---: | ---: | ---: | ---: |
 | Local Git clone, edit and commit | 0.094 | 0.096 | 0.149 | 0.091 |
-| Create a Next.js project | 57.895 | 49.911 | 87.086 | 14.779 |
-| Start server to first interaction | 6.935 | 6.206 | 9.592 | 1.819 |
+| `npx create-next-app` (cached packages) | 57.895 | 49.911 | 87.086 | 14.779 |
+| `npm run dev` (Next.js) → interactive page | 6.935 | 6.206 | 9.592 | 1.819 |
 | Save in Neovim to browser update | 0.101 | 0.115 | 0.137 | 0.091 |
 | Docker vote / rebuild | 11.38 / 5.09 | 12.21 / 4.32 | 15.78 / 7.57 | 9.06 / 1.97 |
 | Jupyter notebook / redraw | 7.94 / 1.92 | 7.23 / 1.65 | 11.55 / 2.66 | 3.30 / 0.69 |
