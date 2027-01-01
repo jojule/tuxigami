@@ -69,17 +69,6 @@
                 "attempts": [1.99, 1.95, 1.96],
                 "selected": 2
               }
-            },
-            "files": {
-              "about": "Tuxigami 1.1 before its release. The page opens in Tuxigami’s own browser beside the terminal. Frequent snapshots are on: Tuxigami also saves every few seconds while Linux works. Debian 13 for ARM64 with 4 virtual CPUs and 2 GB of memory. Earlier tests used Safari.",
-              "primary": {
-                "attempts": [8.58, 9.02, 8.51],
-                "selected": 2
-              },
-              "secondary": {
-                "attempts": [0.4, 0.38, 0.34],
-                "selected": 2
-              }
             }
           }
         },
@@ -121,14 +110,14 @@
               }
             },
             "files": {
-              "about": "Tuxigami 1.1 before its release. The page opens in Tuxigami’s own browser beside the terminal. Frequent snapshots are on: Tuxigami also saves every few seconds while Linux works. Debian 13 for ARM64 with 4 virtual CPUs and 2 GB of memory. Earlier tests used Safari.",
+              "about": "Tuxigami 1.1 tested before its release with Kotux 1.1.1. Frequent snapshots are on. Debian 13 for ARM64 with 2 GB of memory.",
               "primary": {
-                "attempts": [4.67, 2.99, 2.98],
-                "selected": 2
+                "attempts": [0.89, 0.69, 0.7],
+                "selected": 1
               },
               "secondary": {
-                "attempts": [0.39, 0.4, 0.37],
-                "selected": 2
+                "attempts": [0.37, 0.35, 0.35],
+                "selected": 1
               }
             }
           }
@@ -171,9 +160,9 @@
               }
             },
             "files": {
-              "about": "Tuxigami 1.1 before its release. The page opens in Tuxigami’s own browser beside the terminal. Frequent snapshots are on: Tuxigami also saves every few seconds while Linux works. Debian 13 for ARM64 with 3 virtual CPUs and 1 GB of memory. Earlier tests used Safari.",
+              "about": "Tuxigami 1.1 tested before its release with Kotux 1.1.1. Frequent snapshots are on. Debian 13 for ARM64 with 1 GB of memory.",
               "primary": {
-                "attempts": [9.73, 9.65, 9.74],
+                "attempts": [1.29, 1.24, 1.27],
                 "selected": 1
               },
               "secondary": {
@@ -197,6 +186,39 @@
             },
             "save": {
               "attempts": [0.103, 0.101, 0.09]
+            },
+            "docker": {
+              "about": "Tuxigami 1.1 tested before its release with Kotux 1.1.1. Frequent snapshots are on. Debian 13 for ARM64 with 3 GB of memory.",
+              "primary": {
+                "attempts": [9.26, 9.03, 9.2],
+                "selected": 1
+              },
+              "secondary": {
+                "attempts": [1.97, 1.9, 1.95],
+                "selected": 1
+              }
+            },
+            "jupyter": {
+              "about": "Tuxigami 1.1 tested before its release with Kotux 1.1.1. Frequent snapshots are on. Debian 13 for ARM64 with 3 GB of memory.",
+              "primary": {
+                "attempts": [1.83, 1.59, 1.59],
+                "selected": 1
+              },
+              "secondary": {
+                "attempts": [0.26, 0.26, 0.27],
+                "selected": 1
+              }
+            },
+            "files": {
+              "about": "Tuxigami 1.1 tested before its release with Kotux 1.1.1. Frequent snapshots are on. Debian 13 for ARM64 with 3 GB of memory.",
+              "primary": {
+                "attempts": [1.38, 1.25, 1.23],
+                "selected": 2
+              },
+              "secondary": {
+                "attempts": [0.31, 0.28, 0.26],
+                "selected": 2
+              }
             }
           }
         }
@@ -242,18 +264,6 @@
                 "attempts": [1.9, 1.92, 1.91],
                 "selected": 1
               }
-            },
-            "files": {
-              "about": "Tuxigami 1.1 before its release. The page opens in Tuxigami’s own browser beside the terminal. Frequent snapshots are off: Tuxigami saves when you leave the app, not every few seconds. Debian 13 for ARM64 with 4 virtual CPUs and 2 GB of memory. Earlier tests used Safari.",
-              "caveat": "On iPad, the session with snapshots off ran Jupyter alone. The one with snapshots on ran Docker and Jupyter, so the workloads differ.",
-              "primary": {
-                "attempts": [5.14, 5.06, 5.05],
-                "selected": 2
-              },
-              "secondary": {
-                "attempts": [0.4, 0.34, 0.34],
-                "selected": 2
-              }
             }
           }
         },
@@ -295,13 +305,13 @@
               }
             },
             "files": {
-              "about": "Tuxigami 1.1 before its release. The page opens in Tuxigami’s own browser beside the terminal. Frequent snapshots are off: Tuxigami saves when you leave the app, not every few seconds. Debian 13 for ARM64 with 4 virtual CPUs and 2 GB of memory. Earlier tests used Safari.",
+              "about": "Tuxigami 1.1 tested before its release with Kotux 1.1.1. Frequent snapshots are off. Debian 13 for ARM64 with 2 GB of memory.",
               "primary": {
-                "attempts": [3.11, 3.12, 3.04],
+                "attempts": [0.73, 0.73, 0.7],
                 "selected": 2
               },
               "secondary": {
-                "attempts": [0.38, 0.42, 0.36],
+                "attempts": [0.38, 0.38, 0.37],
                 "selected": 2
               }
             }
@@ -345,13 +355,13 @@
               }
             },
             "files": {
-              "about": "Tuxigami 1.1 before its release. The page opens in Tuxigami’s own browser beside the terminal. Frequent snapshots are off: Tuxigami saves when you leave the app, not every few seconds. Debian 13 for ARM64 with 3 virtual CPUs and 1 GB of memory. Earlier tests used Safari.",
+              "about": "Tuxigami 1.1 tested before its release with Kotux 1.1.1. Frequent snapshots are off. Debian 13 for ARM64 with 1 GB of memory.",
               "primary": {
-                "attempts": [6.63, 6.51, 6.55],
+                "attempts": [1.21, 1.2, 1.21],
                 "selected": 1
               },
               "secondary": {
-                "attempts": [0.98, 0.97, 0.95],
+                "attempts": [1.04, 0.98, 1.02],
                 "selected": 1
               }
             }
@@ -373,26 +383,35 @@
               "attempts": [0.091, 0.098, 0.099]
             },
             "docker": {
-              "about": "Tuxigami 1.1 before its release. The page opens in Tuxigami’s own browser beside the terminal. Frequent snapshots are off: Tuxigami saves when you leave the app, not every few seconds. Debian 13 for ARM64 with 6 virtual CPUs and 3 GB of memory. Earlier tests used Safari.",
-              "caveat": "Mac times varied widely as other work increased system load. Select a time to see all three runs.",
+              "about": "Tuxigami 1.1 tested before its release with Kotux 1.1.1. Frequent snapshots are off. Debian 13 for ARM64 with 3 GB of memory.",
               "primary": {
-                "attempts": [9.06, 17.44, 48.95],
-                "selected": 0
+                "attempts": [9.15, 9.02, 8.9],
+                "selected": 2
               },
               "secondary": {
-                "attempts": [1.97, 8.92, 29.12],
-                "selected": 0
+                "attempts": [2.05, 2.07, 1.91],
+                "selected": 2
               }
             },
             "jupyter": {
-              "about": "Tuxigami 1.1 before its release. The page opens in Tuxigami’s own browser beside the terminal. Frequent snapshots are off: Tuxigami saves when you leave the app, not every few seconds. Debian 13 for ARM64 with 6 virtual CPUs and 3 GB of memory. Earlier tests used Safari.",
-              "caveat": "The third Mac run took much longer than the first two. We don’t know why. Select a time to see all three runs.",
+              "about": "Tuxigami 1.1 tested before its release with Kotux 1.1.1. Frequent snapshots are off. Debian 13 for ARM64 with 3 GB of memory.",
               "primary": {
-                "attempts": [3.38, 3.3, 11.21],
+                "attempts": [1.58, 1.82, 1.61],
+                "selected": 0
+              },
+              "secondary": {
+                "attempts": [0.27, 0.26, 0.26],
+                "selected": 0
+              }
+            },
+            "files": {
+              "about": "Tuxigami 1.1 tested before its release with Kotux 1.1.1. Frequent snapshots are off. Debian 13 for ARM64 with 3 GB of memory.",
+              "primary": {
+                "attempts": [1.33, 1.28, 1.28],
                 "selected": 1
               },
               "secondary": {
-                "attempts": [0.67, 0.69, 0.81],
+                "attempts": [0.29, 0.25, 0.26],
                 "selected": 1
               }
             }

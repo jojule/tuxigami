@@ -65,6 +65,10 @@ Change RAM and CPU limits in **Machine → Machine Details** by turning off **Au
 
 On iPhone and iPad, the touch keyboard provides Esc, Ctrl, Alt, Tab and arrow keys, with 22 layouts and five heights. Adjust text size and margins in Settings. Swipe with two fingers to switch terminals. Pinch to zoom one terminal. iPad and Mac also have a menu bar.
 
+In Vim, tmux and other programs that accept mouse input, hold **Shift** while dragging with a pointer to select terminal text. On iPhone and iPad, hold two fingers still for half a second to toggle **Virtual Mouse**. Slide to move the pointer, tap to click or hold to drag.
+
+Terminal programs can request a clipboard write using OSC 52 without Core. Review the text and approve once or for the active tab. Tab access includes remote programs running over SSH. OSC 52 can’t read your clipboard.
+
 | Shortcut | Action |
 | --- | --- |
 | `⇧⌘P` | Open the terminal menu |
@@ -72,6 +76,7 @@ On iPhone and iPad, the touch keyboard provides Esc, Ctrl, Alt, Tab and arrow ke
 | `⌘+` / `⌘−` / `⌘0` | Zoom in, out or reset |
 | `⌃⌘B` | Open the browser and cycle through available layouts |
 | Control + grave accent | Move focus between browser and terminal in split view |
+| `⌃⌘H` | Show or hide the browser controls |
 | `⌘O` / `⇧⌘O` | Insert a quoted file path or open a file with an action |
 | `⌘S` / `⇧⌘S` | Save a snapshot or suspend Linux |
 | `⇧⌘1` | Switch back to the previous disk |
@@ -197,9 +202,9 @@ Drag in multiple files, plain text or links. Drop a folder to connect it, hover 
 
 The [optional Debian package](extensions/) adds the `tuxigami` command, an SSH agent and device authentication to compatible Debian 13 ARM64 disks. It can also [accelerate Git decompression](extensions/core/accelerators/git/) with matching versions of Git and zlib.
 
-In builds with an extension catalog, open **Machine → Extensions → Core** to install the package on the current disk. Halt and restart Linux to start the SSH agent.
+If Tuxigami offers extensions when you start a disk, choose **Download** to install Core or **Skip** to stop offers on that disk. To install later, open **Machine → Extensions…**, choose **Check for Updates**, then select **Core**. Halt and restart Linux to start the SSH agent.
 
-The app can check for updates when a disk starts. **Maybe Later** pauses offers for seven days. You can still check manually, disable the extensions or remove the package from that disk.
+**Check for Updates at Start** is off by default for new downloads. If a disk already has extensions, Tuxigami asks before checking for updates. You can change this setting, check manually, disable extensions or remove them in **Machine → Extensions…**.
 
 The app verifies signed offers and packages. Catalog expiry blocks new installs and updates. An installed extension continues working offline. A signed withdrawal takes effect when the app receives it.
 
@@ -222,7 +227,8 @@ Use `tuxigami paste --image` for PNG output. The CLI also supports file selectio
 
 - **App lock** covers the workspace. Even without extensions, you can configure device authentication for new `dev` and `root` terminals separately on each disk.
 - **Command approval** is an opt-in feature of Tuxigami Core Extensions. Require authentication for `sudo`, `chsh` and `chfn` while leaving ordinary shells unlocked. Use Face ID, Touch ID, the device passcode or the Mac login password. **Recover Linux sign-in** removes Tuxigami’s Linux login rules after authentication and a restart.
-- **Secrets** grants disks access to specific keys and tokens. Clones and imports need fresh grants. Secure Enclave keys stay on the originating device. Eligible software keys and tokens can use iCloud Keychain. Password AutoFill lets you choose a password for each request. Linux programs can retain any passwords or tokens they receive.
+- **Secrets** grants disks access to specific keys and tokens. Clones and imports need fresh grants. Secure Enclave keys stay on the originating device. Eligible software keys and tokens can use iCloud Keychain.
+- **Password AutoFill** lets you choose a password for each request. Check the syntax with `tuxigami help password`. Pipe the output of `tuxigami password` to a trusted program that reads from standard input. Linux programs can retain passwords and tokens they receive.
 - **SSH and Git** support agent access, server restrictions, SSH certificates, commit signing, GitHub public key management and a Git HTTPS credential helper. Run `ssh-add -L` to inspect the public identities available to the disk.
 - **OpenPGP** supports GnuPG file signing, decryption and separate device keys under one identity.
 - **YubiKey support is experimental.** Connect a wired key with CCID enabled. Use PIV for SSH login and Git signing, or OpenPGP for SSH login and GnuPG signing and decryption. Each use requires approval. This integration does not support NFC or FIDO.
@@ -267,13 +273,17 @@ After an interruption, Linux resumes from the last completed snapshot. Later cha
 
 **Background execution.** On iPhone and iPad, switching apps normally pauses Linux. Request up to two hours in **Machine → Background Session** or use `⇧⌘B` for an hour. The OS can decline or end the session early. On Mac, Linux continues while the window is minimized. Quitting with `⌘Q` suspends the disk.
 
-**Backups and portability.** Device backups can include Linux files through iCloud Backup on iPhone and iPad or Time Machine on Mac. Export a disk as a ZIP to keep a separate copy. ZIP archives are unencrypted and may contain secrets. Importing creates a new disk. Restoring running programs requires the original disk, its local key and a compatible kernel. You can also import trusted raw ext4 images in whole GiB sizes from 2 to 32 GiB.
+**Backups and portability.** Device backups can include Linux files through iCloud Backup on iPhone and iPad or Time Machine on Mac. To move a disk, save your work, choose **Machine → Halt… → Sync disk and halt**, then **Disks → … → Export**. Importing the ZIP creates a new disk with your files and installed software. The ZIP excludes connected folders and saved memory.
+
+ZIPs are unencrypted and may contain credentials. Older ZIPs may also include a saved session. Restoring that session requires the original disk, its local key and a compatible kernel. You can also import trusted raw ext4 images in whole GiB sizes from 2 to 32 GiB.
 
 ## Benchmarks
 
-[See the full benchmarks on tuxigami.com](https://tuxigami.com/#benchmarks) to compare Tuxigami with **ViSH**, **Unkernel**, **UTM SE** and **Pocket Distro** by device and task.
+Opening a Python script in Neovim on iPhone Duo took **0.69 s** with Tuxigami closed and **0.35 s** with the app in memory. The first open also resumed the Linux session with JupyterLab still running.
 
-Pre-release Tuxigami 1.1 results in **seconds**, with frequent snapshots **on**. Each cell shows the fastest of three attempts. For paired tasks, the second time comes from the same run as the fastest first time. A dash means there is no scored result for that configuration.
+We tested pre-release builds of Tuxigami 1.1. Times are in **seconds**. We show the fastest of three attempts. For paired tasks, both times come from the attempt with the fastest first result.
+
+**Frequent snapshots on** (default)
 
 | Task | iPad Pro M4 | iPhone Duo | iPhone 14 | MacBook Pro M3 Max |
 | --- | ---: | ---: | ---: | ---: |
@@ -281,17 +291,19 @@ Pre-release Tuxigami 1.1 results in **seconds**, with frequent snapshots **on**.
 | `npx create-next-app` (cached packages) | 59.841 | 52.260 | 93.054 | 16.288 |
 | `npm run dev` (Next.js) → interactive page | 7.227 | 7.060 | 9.995 | 1.900 |
 | Save in Neovim to browser update | 0.099 | 0.100 | 0.148 | 0.090 |
-| Docker vote / rebuild | 11.79 / 5.07 | 11.98 / 5.08 | 19.02 / 8.53 | — |
-| Jupyter notebook / redraw | 8.00 / 1.96 | 7.26 / 1.74 | 12.14 / 2.69 | — |
-| Files to Neovim, cold / warm | 8.51 / 0.34 | 2.98 / 0.37 | 9.65 / 1.00 | — |
+| Docker vote / rebuild | 11.79 / 5.07 | 11.98 / 5.08 | 19.02 / 8.53 | 9.03 / 1.90 |
+| Jupyter notebook / redraw | 8.00 / 1.96 | 7.26 / 1.74 | 12.14 / 2.69 | 1.59 / 0.26 |
+| Open in Neovim, app closed / in memory | — | 0.69 / 0.35 | 1.24 / 1.00 | 1.23 / 0.26 |
 
-Turning off **Frequent snapshots** in **Machine Details** can speed up some tasks. [Compare timings with snapshots on and off](https://tuxigami.com/#benchmarks) for your device. If Tuxigami closes unexpectedly, you can lose changes since the last snapshot.
+The iPad had less than the required 20 GB free for the Neovim document test. We show the workflow in the video and leave that result unscored in both tables.
 
-| [Docker · 45 s](media/benchmarks/docker.mp4) | [Jupyter · 35 s](media/benchmarks/jupyter.mp4) | [Files · 25 s](media/benchmarks/files.mp4) |
+[Compare apps and devices on tuxigami.com](https://tuxigami.com/#benchmarks) · [Download all scored attempts and configurations (JSON)](media/benchmarks/results.json)
+
+| [Docker · 45 s](media/benchmarks/docker.mp4) | [Jupyter · 35 s](media/benchmarks/jupyter.mp4) | [Files · 14 s](media/benchmarks/files.mp4) |
 | --- | --- | --- |
-| [![Watch the voting app run in Docker](media/benchmarks/docker.jpg)](media/benchmarks/docker.mp4) | [![Watch the taxi map update in Jupyter](media/benchmarks/jupyter.jpg)](media/benchmarks/jupyter.mp4) | [![Watch a script open from Files](media/benchmarks/files.jpg)](media/benchmarks/files.mp4) |
+| [![Watch the voting app run in Docker](media/benchmarks/docker.jpg)](media/benchmarks/docker.mp4) | [![Watch the taxi map update in Jupyter](media/benchmarks/jupyter.jpg)](media/benchmarks/jupyter.mp4) | [![Watch a Python script open in Neovim from Files](media/benchmarks/files.jpg)](media/benchmarks/files.mp4) |
 
-The videos show the workloads on iPad with frequent snapshots **off**. Pauses are cut and some typing is sped up. Use the measurements above for timing.
+We recorded these iPad demos with frequent snapshots **off**. We cut pauses and sped up some typing. The tables show the measured times.
 
 <details>
 <summary>Test conditions, snapshots off and comparison data</summary>
@@ -299,10 +311,10 @@ The videos show the workloads on iPad with frequent snapshots **off**. Pauses ar
 - **Git** clones a local repository of 1,024 files without hard links, changes one file and commits it.
 - **Next.js** tests use version 16.5.1. `npx create-next-app` installs dependencies from the npm cache and generates route types. We time `npm run dev` from a warm restart until a click updates the counter, plus two browser frames. The Neovim test measures how long a saved edit takes to appear in the browser without resetting the counter.
 - **Docker** starts five cached services, submits a vote and waits for the result. The second measurement rebuilds one changed service and checks the updated page.
-- **Jupyter** runs the taxi notebook from a fresh Python kernel, excluding JupyterLab startup. Changing the hour reruns only the last cell.
-- **Files** opens a Python script in Neovim. The first measurement includes restoring the Linux session. The second starts with the session in memory.
+- **Jupyter** runs the taxi notebook from a fresh Python kernel until the map arrives. We exclude JupyterLab startup and on-screen rendering. For the redraw, we rerun the last cell for three different hours and report the median time.
+- **Files** opens a Python script from Files or Finder. Timing starts at app launch or document delivery on iPhone and iPad, or at the Launch Services open request on Mac. It ends when Neovim displays the script. The first open resumes suspended Linux. We verify that the same session and JupyterLab are still running. The second open starts with Linux already running.
 
-**Frequent snapshots off**, in seconds. Switching disks and suspending still save the session.
+**Frequent snapshots off**, in seconds. You can turn them off in **Machine Details**. Switching disks and suspending still save the session. If the app closes unexpectedly, you can lose changes since the last snapshot.
 
 | Task | iPad Pro M4 | iPhone Duo | iPhone 14 | MacBook Pro M3 Max |
 | --- | ---: | ---: | ---: | ---: |
@@ -310,15 +322,13 @@ The videos show the workloads on iPad with frequent snapshots **off**. Pauses ar
 | `npx create-next-app` (cached packages) | 57.895 | 49.911 | 87.086 | 14.779 |
 | `npm run dev` (Next.js) → interactive page | 6.935 | 6.206 | 9.592 | 1.819 |
 | Save in Neovim to browser update | 0.101 | 0.115 | 0.137 | 0.091 |
-| Docker vote / rebuild | 11.38 / 5.09 | 12.21 / 4.32 | 15.78 / 7.57 | 9.06 / 1.97 |
-| Jupyter notebook / redraw | 7.94 / 1.92 | 7.23 / 1.65 | 11.55 / 2.66 | 3.30 / 0.69 |
-| Files to Neovim, cold / warm | 5.05 / 0.34 | 3.04 / 0.36 | 6.51 / 0.97 | — |
+| Docker vote / rebuild | 11.38 / 5.09 | 12.21 / 4.32 | 15.78 / 7.57 | 8.90 / 1.91 |
+| Jupyter notebook / redraw | 7.94 / 1.92 | 7.23 / 1.65 | 11.55 / 2.66 | 1.58 / 0.27 |
+| Open in Neovim, app closed / in memory | — | 0.70 / 0.37 | 1.20 / 0.98 | 1.28 / 0.25 |
 
-On iPad, the Files test followed Jupyter alone with snapshots off and both Docker and Jupyter with snapshots on. Mac Docker and Jupyter times varied widely across runs. We measured both on Mac with snapshots off only.
+The document tests and the Mac Docker and Jupyter tests used Kotux 1.1.1. The other results come from earlier Tuxigami 1.1 builds.
 
-The first four tasks also include comparisons on iPad Pro M4 and iPhone Duo with ViSH 1.1.1, Unkernel 1.0.0, UTM SE 5.0.9 and Pocket Distro 1.0.5.
-
-[Download all scored attempts and configurations (JSON)](media/benchmarks/results.json). Linux distributions, resource allocations and browser paths vary by app.
+For the first four tasks, we also tested ViSH 1.1.1, Unkernel 1.0.0, UTM SE 5.0.9 and Pocket Distro 1.0.5 on iPad Pro M4 and iPhone Duo. Linux distributions, resource allocations and browser paths vary by app.
 
 </details>
 
